@@ -4,6 +4,8 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://janeskin.cz',
   output: 'static',
+  // Všechny adresy končí lomítkem, stejně jako v sitemapě (jinak Google vidí každou stránku dvakrát).
+  trailingSlash: 'always',
   integrations: [
     sitemap({
       // interní přehled stylů do vyhledávání nepatří

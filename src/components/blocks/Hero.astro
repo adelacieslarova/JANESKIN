@@ -4,10 +4,10 @@ import Button from '../ui/Button.astro';
 /* Stejné čtyři body jako na tištěném banneru u salonu — ať web a polep mluví
    stejně. Každý vede na příslušnou kategorii ve službách. */
 const bannerItems = [
-  { label: 'Profesionální péče o pleť', href: '/sluzby#kosmeticka-pece' },
-  { label: 'Anti-aging ošetření', href: '/sluzby#kosmeticka-pece' },
-  { label: 'Microneedling', href: '/sluzby#microneedling' },
-  { label: 'Lash lifting řas a laminace obočí', href: '/sluzby#laminace' },
+  { label: 'Profesionální péče o pleť', href: '/sluzby/#kosmeticka-pece' },
+  { label: 'Anti-aging ošetření', href: '/sluzby/#kosmeticka-pece' },
+  { label: 'Microneedling', href: '/sluzby/#microneedling' },
+  { label: 'Lash lifting řas a laminace obočí', href: '/sluzby/#laminace' },
 ];
 ---
 
@@ -43,7 +43,7 @@ const bannerItems = [
         </p>
         <div class="hero__actions" data-animate data-delay="400">
           <Button href="https://noona.app/cs/janeskinsalonjanaszymikova" variant="primary" size="lg" target="_blank" rel="noopener noreferrer">Objednat se</Button>
-          <Button href="/sluzby" variant="outline" size="lg">Prohlédnout služby</Button>
+          <Button href="/sluzby/" variant="outline" size="lg">Prohlédnout služby</Button>
         </div>
       </div>
     </div>
